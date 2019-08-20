@@ -7,7 +7,7 @@ PR: [#213](https://github.com/twitterdev/twitter-python-ads-sdk/pull/213)
 We're excited to announce that the Ads API Python SDK now supports rate-limit handling & request retry for the first time ever!:tada:  
 You can enable and try it out by setting following options:
 
-```
+```py
 client = Client(
     CONSUMER_KEY,
     CONSUMER_SECRET,
