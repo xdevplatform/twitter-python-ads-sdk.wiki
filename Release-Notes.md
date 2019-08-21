@@ -40,3 +40,14 @@ response = PromotedTweet.attach(
     tweet_ids=['111111111111111111', '222222222222222222' ... ]
 )
 ```
+
+### `Analytics.async_stats_job_result()` returns data through instance attributes (previously returned a list)
+PR: https://github.com/twitterdev/twitter-python-ads-sdk/pull/211
+
+Example:
+```diff
+async_stats_job_result = LineItem.async_stats_job_result(account, [job_id]).first
+
+- async_data_url = LineItem.async_stats_job_data(account, async_stats_job_result['url'])
++ async_data = LineItem.async_stats_job_data(account, async_stats_job_result.url)
+```
